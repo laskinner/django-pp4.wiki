@@ -1,3 +1,7 @@
 Welcome to the django-luke-blog wiki!
 
-||Title|Charfield|
+About {
+Title: CharField,
+Content: Text,
+Updated On: DateTime
+}
